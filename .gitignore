@@ -1,0 +1,6 @@
+# 배포용 저장소: 페이지에 필요한 파일만 올림 (스크린샷·작업용 이미지·문서 제외)
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/assets/
